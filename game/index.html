@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Tide — a one-day fishing game</title>
+<meta name="description" content="Pick a spot, charge the cast, strike on the plunge, and fight the fish on a tension line before lantern time.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='14' r='9' fill='%23d23c2a'/%3E%3Cpath d='M7 14h18a9 9 0 0 1-18 0z' fill='%23f4efe2'/%3E%3Crect x='15' y='1' width='2' height='6' fill='%23e8e2d4'/%3E%3C/svg%3E">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: radial-gradient(120% 120% at 50% 30%, #16324a 0%, #0a1622 70%); }
+  #pond { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: crosshair; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="pond" aria-label="Lantern Tide fishing game: hold and release to cast, strike when the bobber plunges, then reel while watching the tension"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
